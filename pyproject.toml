@@ -1,0 +1,11 @@
+[project]
+name = "dbx-access"
+version = "0.1.0"
+description = "Call a Databricks App endpoint remotely using service principal OAuth"
+requires-python = ">=3.11"
+dependencies = [
+    "databricks-sdk",
+    "python-dotenv",
+    "requests",
+]
+
